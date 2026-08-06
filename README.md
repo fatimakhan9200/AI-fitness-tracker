@@ -38,7 +38,7 @@ git clone https://github.com/fatimakhan9200/AI-fitness-tracker
 2. Navigate to the project directory.
 
 ```bash
-cd vantage-ai-fitness-planner
+cd Vantage AI Fitness Planner Prototype
 ```
 
 3. Open `index.html` in your preferred web browser.
